@@ -1,0 +1,201 @@
+﻿RFQ ID,RFQ Date,Material ID,Supplier ID,Supplier Name,Quoted Price,Quoted Lead Time,Quotation Submission Date,Technical Compliance,Commercial Compliance,Selected Supplier,Selection Status,Selection Reason
+RFQ0001,2025-09-17 00:00:00,MAT017,SUP007,Vertex Materials 07,548.34,38,2025-09-24 00:00:00,Compliant,Compliant,Vertex Materials 07,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0001,2025-09-17 00:00:00,MAT017,SUP021,Nova Components 21,671.08,46,2025-09-22 00:00:00,Compliant,Conditional,Vertex Materials 07,Not Selected,Lower weighted score
+RFQ0002,2025-03-25 00:00:00,MAT030,SUP008,Prime Systems 08,155.42,15,2025-03-26 00:00:00,Compliant,Non-compliant,Prime Systems 08,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0002,2025-03-25 00:00:00,MAT030,SUP018,Prime Systems 18,160.52,24,2025-03-29 00:00:00,Compliant,Non-compliant,Prime Systems 08,Not Selected,Lower weighted score
+RFQ0003,2025-06-19 00:00:00,MAT001,SUP014,Orion Manufacturing 14,318.84,22,2025-06-21 00:00:00,Non-compliant,Compliant,Orion Manufacturing 14,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0003,2025-06-19 00:00:00,MAT001,SUP022,Vertex Materials 22,347.71,10,2025-06-26 00:00:00,Non-compliant,Compliant,Orion Manufacturing 14,Not Selected,Lower weighted score
+RFQ0004,2025-02-01 00:00:00,MAT033,SUP018,Prime Systems 18,237.08,40,2025-02-03 00:00:00,Compliant,Compliant,Apex Industrial 25,Not Selected,Lower weighted score
+RFQ0004,2025-02-01 00:00:00,MAT033,SUP025,Apex Industrial 25,184.63,16,2025-02-04 00:00:00,Compliant,Compliant,Apex Industrial 25,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0005,2025-11-01 00:00:00,MAT035,SUP015,Apex Industrial 15,358.14,34,2025-11-05 00:00:00,Conditional,Compliant,Apex Industrial 15,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0005,2025-11-01 00:00:00,MAT035,SUP013,Prime Systems 13,348.38,12,2025-11-03 00:00:00,Non-compliant,Non-compliant,Apex Industrial 15,Not Selected,Lower weighted score
+RFQ0006,2025-06-05 00:00:00,MAT034,SUP014,Orion Manufacturing 14,115.62,15,2025-06-11 00:00:00,Compliant,Conditional,Vertex Materials 12,Not Selected,Lower weighted score
+RFQ0006,2025-06-05 00:00:00,MAT034,SUP012,Vertex Materials 12,113.67,20,2025-06-13 00:00:00,Compliant,Compliant,Vertex Materials 12,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0007,2025-08-19 00:00:00,MAT001,SUP022,Vertex Materials 22,310.53,50,2025-08-24 00:00:00,Compliant,Conditional,Prime Systems 23,Not Selected,Lower weighted score
+RFQ0007,2025-08-19 00:00:00,MAT001,SUP023,Prime Systems 23,258.94,6,2025-08-21 00:00:00,Compliant,Compliant,Prime Systems 23,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0008,2025-03-19 00:00:00,MAT004,SUP021,Nova Components 21,526.04,18,2025-03-25 00:00:00,Compliant,Compliant,Nova Components 21,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0008,2025-03-19 00:00:00,MAT004,SUP012,Vertex Materials 12,616.79,51,2025-03-21 00:00:00,Conditional,Conditional,Nova Components 21,Not Selected,Lower weighted score
+RFQ0009,2025-12-14 00:00:00,MAT037,SUP011,Nova Components 11,34.63,54,2025-12-15 00:00:00,Conditional,Non-compliant,Vertex Materials 17,Not Selected,Lower weighted score
+RFQ0009,2025-12-14 00:00:00,MAT037,SUP017,Vertex Materials 17,33.66,31,2025-12-16 00:00:00,Conditional,Compliant,Vertex Materials 17,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0010,2025-05-31 00:00:00,MAT001,SUP023,Prime Systems 23,310.94,10,2025-06-04 00:00:00,Compliant,Non-compliant,Prime Systems 23,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0010,2025-05-31 00:00:00,MAT001,SUP024,Orion Manufacturing 24,288.28,39,2025-06-08 00:00:00,Non-compliant,Compliant,Prime Systems 23,Not Selected,Lower weighted score
+RFQ0011,2025-07-03 00:00:00,MAT036,SUP025,Apex Industrial 25,847.27,24,2025-07-04 00:00:00,Compliant,Compliant,Vertex Materials 07,Not Selected,Lower weighted score
+RFQ0011,2025-07-03 00:00:00,MAT036,SUP007,Vertex Materials 07,897.94,12,2025-07-09 00:00:00,Compliant,Compliant,Vertex Materials 07,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0012,2025-05-15 00:00:00,MAT011,SUP010,Apex Industrial 10,456.37,22,2025-05-19 00:00:00,Non-compliant,Compliant,Apex Industrial 10,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0012,2025-05-15 00:00:00,MAT011,SUP016,Nova Components 16,521.81,51,2025-05-16 00:00:00,Conditional,Compliant,Apex Industrial 10,Not Selected,Lower weighted score
+RFQ0013,2025-09-28 00:00:00,MAT028,SUP020,Apex Industrial 20,602.28,37,2025-10-02 00:00:00,Compliant,Compliant,Apex Industrial 10,Not Selected,Lower weighted score
+RFQ0013,2025-09-28 00:00:00,MAT028,SUP010,Apex Industrial 10,450.96,31,2025-09-29 00:00:00,Compliant,Compliant,Apex Industrial 10,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0014,2025-10-26 00:00:00,MAT036,SUP002,Vertex Materials 02,940.25,31,2025-10-27 00:00:00,Conditional,Non-compliant,Nova Components 21,Not Selected,Lower weighted score
+RFQ0014,2025-10-26 00:00:00,MAT036,SUP021,Nova Components 21,779.12,53,2025-11-01 00:00:00,Conditional,Non-compliant,Nova Components 21,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0015,2025-06-16 00:00:00,MAT025,SUP009,Orion Manufacturing 09,801.89,50,2025-06-20 00:00:00,Non-compliant,Compliant,Orion Manufacturing 14,Not Selected,Lower weighted score
+RFQ0015,2025-06-16 00:00:00,MAT025,SUP014,Orion Manufacturing 14,881.88,19,2025-06-19 00:00:00,Conditional,Compliant,Orion Manufacturing 14,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0016,2025-02-28 00:00:00,MAT036,SUP012,Vertex Materials 12,892.21,27,2025-03-01 00:00:00,Compliant,Compliant,Vertex Materials 12,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0016,2025-02-28 00:00:00,MAT036,SUP017,Vertex Materials 17,717.29,25,2025-03-03 00:00:00,Conditional,Non-compliant,Vertex Materials 12,Not Selected,Lower weighted score
+RFQ0017,2025-03-28 00:00:00,MAT035,SUP001,Nova Components 01,355.62,24,2025-03-29 00:00:00,Compliant,Conditional,Vertex Materials 12,Not Selected,Lower weighted score
+RFQ0017,2025-03-28 00:00:00,MAT035,SUP012,Vertex Materials 12,320.33,14,2025-04-03 00:00:00,Non-compliant,Compliant,Vertex Materials 12,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0018,2025-04-02 00:00:00,MAT023,SUP024,Orion Manufacturing 24,95.5,9,2025-04-10 00:00:00,Compliant,Non-compliant,Apex Industrial 15,Not Selected,Lower weighted score
+RFQ0018,2025-04-02 00:00:00,MAT023,SUP015,Apex Industrial 15,88.71,35,2025-04-05 00:00:00,Non-compliant,Compliant,Apex Industrial 15,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0019,2025-11-17 00:00:00,MAT021,SUP003,Prime Systems 03,785.46,44,2025-11-23 00:00:00,Compliant,Conditional,Prime Systems 03,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0019,2025-11-17 00:00:00,MAT021,SUP021,Nova Components 21,842.47,28,2025-11-21 00:00:00,Non-compliant,Compliant,Prime Systems 03,Not Selected,Lower weighted score
+RFQ0020,2025-09-04 00:00:00,MAT009,SUP017,Vertex Materials 17,219.06,35,2025-09-09 00:00:00,Compliant,Compliant,Vertex Materials 17,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0020,2025-09-04 00:00:00,MAT009,SUP024,Orion Manufacturing 24,211.61,33,2025-09-08 00:00:00,Compliant,Non-compliant,Vertex Materials 17,Not Selected,Lower weighted score
+RFQ0021,2025-04-11 00:00:00,MAT033,SUP025,Apex Industrial 25,167.52,51,2025-04-16 00:00:00,Conditional,Conditional,Apex Industrial 25,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0021,2025-04-11 00:00:00,MAT033,SUP015,Apex Industrial 15,230.04,13,2025-04-14 00:00:00,Conditional,Non-compliant,Apex Industrial 25,Not Selected,Lower weighted score
+RFQ0022,2025-05-29 00:00:00,MAT050,SUP004,Orion Manufacturing 04,156.17,25,2025-06-01 00:00:00,Conditional,Compliant,Orion Manufacturing 04,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0022,2025-05-29 00:00:00,MAT050,SUP005,Apex Industrial 05,146.54,16,2025-06-01 00:00:00,Conditional,Conditional,Orion Manufacturing 04,Not Selected,Lower weighted score
+RFQ0023,2025-11-25 00:00:00,MAT035,SUP001,Nova Components 01,264.07,54,2025-12-02 00:00:00,Compliant,Compliant,Nova Components 01,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0023,2025-11-25 00:00:00,MAT035,SUP021,Nova Components 21,266.54,42,2025-11-29 00:00:00,Compliant,Non-compliant,Nova Components 01,Not Selected,Lower weighted score
+RFQ0024,2025-08-07 00:00:00,MAT031,SUP005,Apex Industrial 05,167.39,47,2025-08-10 00:00:00,Non-compliant,Compliant,Apex Industrial 05,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0024,2025-08-07 00:00:00,MAT031,SUP003,Prime Systems 03,192.91,46,2025-08-14 00:00:00,Non-compliant,Non-compliant,Apex Industrial 05,Not Selected,Lower weighted score
+RFQ0025,2025-03-20 00:00:00,MAT050,SUP010,Apex Industrial 10,121.13,5,2025-03-22 00:00:00,Conditional,Conditional,Apex Industrial 05,Not Selected,Lower weighted score
+RFQ0025,2025-03-20 00:00:00,MAT050,SUP005,Apex Industrial 05,147.48,13,2025-03-28 00:00:00,Conditional,Compliant,Apex Industrial 05,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0026,2025-11-15 00:00:00,MAT038,SUP002,Vertex Materials 02,277.07,10,2025-11-18 00:00:00,Compliant,Conditional,Vertex Materials 02,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0026,2025-11-15 00:00:00,MAT038,SUP019,Orion Manufacturing 19,275.62,35,2025-11-17 00:00:00,Non-compliant,Compliant,Vertex Materials 02,Not Selected,Lower weighted score
+RFQ0027,2025-11-28 00:00:00,MAT045,SUP006,Nova Components 06,960.78,6,2025-12-01 00:00:00,Compliant,Compliant,Nova Components 06,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0027,2025-11-28 00:00:00,MAT045,SUP018,Prime Systems 18,931.69,29,2025-12-01 00:00:00,Non-compliant,Non-compliant,Nova Components 06,Not Selected,Lower weighted score
+RFQ0028,2025-05-06 00:00:00,MAT039,SUP006,Nova Components 06,393.01,21,2025-05-11 00:00:00,Non-compliant,Compliant,Nova Components 06,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0028,2025-05-06 00:00:00,MAT039,SUP007,Vertex Materials 07,563.63,5,2025-05-08 00:00:00,Non-compliant,Compliant,Nova Components 06,Not Selected,Lower weighted score
+RFQ0029,2025-01-08 00:00:00,MAT019,SUP024,Orion Manufacturing 24,645.54,46,2025-01-15 00:00:00,Compliant,Compliant,Orion Manufacturing 24,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0029,2025-01-08 00:00:00,MAT019,SUP017,Vertex Materials 17,650.16,41,2025-01-09 00:00:00,Compliant,Non-compliant,Orion Manufacturing 24,Not Selected,Lower weighted score
+RFQ0030,2025-06-18 00:00:00,MAT019,SUP021,Nova Components 21,512.62,30,2025-06-23 00:00:00,Conditional,Non-compliant,Prime Systems 08,Not Selected,Lower weighted score
+RFQ0030,2025-06-18 00:00:00,MAT019,SUP008,Prime Systems 08,541.79,19,2025-06-23 00:00:00,Compliant,Conditional,Prime Systems 08,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0031,2025-08-21 00:00:00,MAT043,SUP003,Prime Systems 03,636.76,29,2025-08-27 00:00:00,Conditional,Conditional,Vertex Materials 07,Not Selected,Lower weighted score
+RFQ0031,2025-08-21 00:00:00,MAT043,SUP007,Vertex Materials 07,579.78,30,2025-08-22 00:00:00,Compliant,Non-compliant,Vertex Materials 07,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0032,2025-07-07 00:00:00,MAT012,SUP021,Nova Components 21,843.76,30,2025-07-13 00:00:00,Conditional,Compliant,Apex Industrial 25,Not Selected,Lower weighted score
+RFQ0032,2025-07-07 00:00:00,MAT012,SUP025,Apex Industrial 25,763.85,36,2025-07-15 00:00:00,Compliant,Non-compliant,Apex Industrial 25,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0033,2025-11-20 00:00:00,MAT021,SUP015,Apex Industrial 15,897.98,48,2025-11-22 00:00:00,Compliant,Conditional,Orion Manufacturing 09,Not Selected,Lower weighted score
+RFQ0033,2025-11-20 00:00:00,MAT021,SUP009,Orion Manufacturing 09,785.59,40,2025-11-22 00:00:00,Conditional,Compliant,Orion Manufacturing 09,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0034,2025-05-23 00:00:00,MAT038,SUP004,Orion Manufacturing 04,269.8,51,2025-05-31 00:00:00,Compliant,Compliant,Orion Manufacturing 04,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0034,2025-05-23 00:00:00,MAT038,SUP003,Prime Systems 03,279.9,28,2025-05-29 00:00:00,Compliant,Compliant,Orion Manufacturing 04,Not Selected,Lower weighted score
+RFQ0035,2025-04-18 00:00:00,MAT036,SUP005,Apex Industrial 05,699.98,38,2025-04-24 00:00:00,Compliant,Compliant,Apex Industrial 05,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0035,2025-04-18 00:00:00,MAT036,SUP012,Vertex Materials 12,917.63,54,2025-04-25 00:00:00,Compliant,Non-compliant,Apex Industrial 05,Not Selected,Lower weighted score
+RFQ0036,2025-11-12 00:00:00,MAT043,SUP024,Orion Manufacturing 24,656.01,47,2025-11-16 00:00:00,Non-compliant,Compliant,Orion Manufacturing 24,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0036,2025-11-12 00:00:00,MAT043,SUP014,Orion Manufacturing 14,768.72,26,2025-11-13 00:00:00,Conditional,Non-compliant,Orion Manufacturing 24,Not Selected,Lower weighted score
+RFQ0037,2025-01-03 00:00:00,MAT032,SUP007,Vertex Materials 07,946.14,52,2025-01-06 00:00:00,Non-compliant,Compliant,Vertex Materials 17,Not Selected,Lower weighted score
+RFQ0037,2025-01-03 00:00:00,MAT032,SUP017,Vertex Materials 17,760.24,17,2025-01-10 00:00:00,Non-compliant,Compliant,Vertex Materials 17,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0038,2025-11-12 00:00:00,MAT007,SUP017,Vertex Materials 17,106.41,12,2025-11-15 00:00:00,Compliant,Conditional,Vertex Materials 17,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0038,2025-11-12 00:00:00,MAT007,SUP014,Orion Manufacturing 14,119.79,44,2025-11-20 00:00:00,Compliant,Conditional,Vertex Materials 17,Not Selected,Lower weighted score
+RFQ0039,2025-07-08 00:00:00,MAT045,SUP007,Vertex Materials 07,832.76,24,2025-07-16 00:00:00,Compliant,Compliant,Vertex Materials 07,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0039,2025-07-08 00:00:00,MAT045,SUP002,Vertex Materials 02,731.14,39,2025-07-13 00:00:00,Conditional,Compliant,Vertex Materials 07,Not Selected,Lower weighted score
+RFQ0040,2025-06-14 00:00:00,MAT047,SUP010,Apex Industrial 10,847.22,43,2025-06-21 00:00:00,Compliant,Non-compliant,Apex Industrial 10,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0040,2025-06-14 00:00:00,MAT047,SUP011,Nova Components 11,882,15,2025-06-16 00:00:00,Conditional,Conditional,Apex Industrial 10,Not Selected,Lower weighted score
+RFQ0041,2025-01-29 00:00:00,MAT027,SUP009,Orion Manufacturing 09,285.28,31,2025-02-05 00:00:00,Conditional,Conditional,Nova Components 16,Not Selected,Lower weighted score
+RFQ0041,2025-01-29 00:00:00,MAT027,SUP016,Nova Components 16,286.61,28,2025-01-31 00:00:00,Compliant,Conditional,Nova Components 16,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0042,2025-04-12 00:00:00,MAT017,SUP005,Apex Industrial 05,520.78,37,2025-04-20 00:00:00,Conditional,Conditional,Prime Systems 23,Not Selected,Lower weighted score
+RFQ0042,2025-04-12 00:00:00,MAT017,SUP023,Prime Systems 23,725.35,40,2025-04-20 00:00:00,Conditional,Compliant,Prime Systems 23,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0043,2025-04-19 00:00:00,MAT039,SUP002,Vertex Materials 02,505.78,17,2025-04-23 00:00:00,Conditional,Compliant,Vertex Materials 02,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0043,2025-04-19 00:00:00,MAT039,SUP022,Vertex Materials 22,417.56,44,2025-04-26 00:00:00,Conditional,Non-compliant,Vertex Materials 02,Not Selected,Lower weighted score
+RFQ0044,2025-12-06 00:00:00,MAT023,SUP005,Apex Industrial 05,81.57,15,2025-12-12 00:00:00,Non-compliant,Compliant,Orion Manufacturing 19,Not Selected,Lower weighted score
+RFQ0044,2025-12-06 00:00:00,MAT023,SUP019,Orion Manufacturing 19,75.9,31,2025-12-12 00:00:00,Compliant,Compliant,Orion Manufacturing 19,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0045,2025-12-12 00:00:00,MAT004,SUP009,Orion Manufacturing 09,528.28,15,2025-12-16 00:00:00,Compliant,Conditional,Orion Manufacturing 09,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0045,2025-12-12 00:00:00,MAT004,SUP018,Prime Systems 18,647.49,11,2025-12-20 00:00:00,Compliant,Conditional,Orion Manufacturing 09,Not Selected,Lower weighted score
+RFQ0046,2025-03-04 00:00:00,MAT016,SUP017,Vertex Materials 17,452.64,9,2025-03-07 00:00:00,Compliant,Compliant,Vertex Materials 17,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0046,2025-03-04 00:00:00,MAT016,SUP019,Orion Manufacturing 19,419.06,46,2025-03-07 00:00:00,Conditional,Conditional,Vertex Materials 17,Not Selected,Lower weighted score
+RFQ0047,2025-06-14 00:00:00,MAT005,SUP021,Nova Components 21,45.24,25,2025-06-22 00:00:00,Compliant,Non-compliant,Nova Components 21,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0047,2025-06-14 00:00:00,MAT005,SUP010,Apex Industrial 10,36.6,47,2025-06-19 00:00:00,Conditional,Conditional,Nova Components 21,Not Selected,Lower weighted score
+RFQ0048,2025-03-07 00:00:00,MAT006,SUP009,Orion Manufacturing 09,693.26,28,2025-03-08 00:00:00,Non-compliant,Conditional,Prime Systems 13,Not Selected,Lower weighted score
+RFQ0048,2025-03-07 00:00:00,MAT006,SUP013,Prime Systems 13,731,32,2025-03-10 00:00:00,Compliant,Conditional,Prime Systems 13,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0049,2025-09-25 00:00:00,MAT032,SUP008,Prime Systems 08,1014.75,27,2025-10-02 00:00:00,Non-compliant,Non-compliant,Nova Components 11,Not Selected,Lower weighted score
+RFQ0049,2025-09-25 00:00:00,MAT032,SUP011,Nova Components 11,762.28,7,2025-09-26 00:00:00,Compliant,Compliant,Nova Components 11,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0050,2025-07-26 00:00:00,MAT047,SUP002,Vertex Materials 02,670.29,19,2025-07-27 00:00:00,Non-compliant,Non-compliant,Prime Systems 13,Not Selected,Lower weighted score
+RFQ0050,2025-07-26 00:00:00,MAT047,SUP013,Prime Systems 13,743.13,18,2025-07-29 00:00:00,Non-compliant,Compliant,Prime Systems 13,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0051,2025-05-30 00:00:00,MAT008,SUP018,Prime Systems 18,113.58,5,2025-06-07 00:00:00,Compliant,Compliant,Prime Systems 18,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0051,2025-05-30 00:00:00,MAT008,SUP015,Apex Industrial 15,135.33,44,2025-05-31 00:00:00,Compliant,Non-compliant,Prime Systems 18,Not Selected,Lower weighted score
+RFQ0052,2025-02-02 00:00:00,MAT009,SUP019,Orion Manufacturing 19,229.57,10,2025-02-06 00:00:00,Compliant,Non-compliant,Orion Manufacturing 19,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0052,2025-02-02 00:00:00,MAT009,SUP015,Apex Industrial 15,225.44,20,2025-02-04 00:00:00,Compliant,Non-compliant,Orion Manufacturing 19,Not Selected,Lower weighted score
+RFQ0053,2025-07-06 00:00:00,MAT013,SUP019,Orion Manufacturing 19,212.84,5,2025-07-08 00:00:00,Compliant,Compliant,Orion Manufacturing 19,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0053,2025-07-06 00:00:00,MAT013,SUP007,Vertex Materials 07,218.02,28,2025-07-11 00:00:00,Compliant,Non-compliant,Orion Manufacturing 19,Not Selected,Lower weighted score
+RFQ0054,2025-10-29 00:00:00,MAT003,SUP020,Apex Industrial 20,228.02,42,2025-11-02 00:00:00,Non-compliant,Non-compliant,Apex Industrial 05,Not Selected,Lower weighted score
+RFQ0054,2025-10-29 00:00:00,MAT003,SUP005,Apex Industrial 05,276.45,14,2025-11-05 00:00:00,Conditional,Compliant,Apex Industrial 05,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0055,2025-08-30 00:00:00,MAT019,SUP008,Prime Systems 08,521.57,12,2025-09-02 00:00:00,Compliant,Conditional,Nova Components 01,Not Selected,Lower weighted score
+RFQ0055,2025-08-30 00:00:00,MAT019,SUP001,Nova Components 01,672.68,25,2025-09-05 00:00:00,Compliant,Compliant,Nova Components 01,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0056,2025-01-18 00:00:00,MAT010,SUP023,Prime Systems 23,516.99,51,2025-01-25 00:00:00,Conditional,Non-compliant,Prime Systems 08,Not Selected,Lower weighted score
+RFQ0056,2025-01-18 00:00:00,MAT010,SUP008,Prime Systems 08,394.05,9,2025-01-19 00:00:00,Non-compliant,Compliant,Prime Systems 08,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0057,2025-01-03 00:00:00,MAT001,SUP003,Prime Systems 03,361.07,45,2025-01-07 00:00:00,Conditional,Compliant,Vertex Materials 07,Not Selected,Lower weighted score
+RFQ0057,2025-01-03 00:00:00,MAT001,SUP007,Vertex Materials 07,266.59,27,2025-01-10 00:00:00,Compliant,Compliant,Vertex Materials 07,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0058,2025-07-04 00:00:00,MAT045,SUP014,Orion Manufacturing 14,792.65,18,2025-07-11 00:00:00,Non-compliant,Compliant,Orion Manufacturing 14,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0058,2025-07-04 00:00:00,MAT045,SUP006,Nova Components 06,983.1,10,2025-07-07 00:00:00,Conditional,Compliant,Orion Manufacturing 14,Not Selected,Lower weighted score
+RFQ0059,2025-05-12 00:00:00,MAT029,SUP017,Vertex Materials 17,384.55,15,2025-05-14 00:00:00,Compliant,Compliant,Vertex Materials 17,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0059,2025-05-12 00:00:00,MAT029,SUP008,Prime Systems 08,365.43,14,2025-05-19 00:00:00,Compliant,Conditional,Vertex Materials 17,Not Selected,Lower weighted score
+RFQ0060,2025-09-01 00:00:00,MAT032,SUP024,Orion Manufacturing 24,954.93,36,2025-09-03 00:00:00,Non-compliant,Compliant,Nova Components 11,Not Selected,Lower weighted score
+RFQ0060,2025-09-01 00:00:00,MAT032,SUP011,Nova Components 11,882.1,33,2025-09-06 00:00:00,Compliant,Compliant,Nova Components 11,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0061,2025-08-22 00:00:00,MAT032,SUP025,Apex Industrial 25,959.4,52,2025-08-24 00:00:00,Conditional,Conditional,Prime Systems 18,Not Selected,Lower weighted score
+RFQ0061,2025-08-22 00:00:00,MAT032,SUP018,Prime Systems 18,766.71,51,2025-08-29 00:00:00,Conditional,Compliant,Prime Systems 18,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0062,2025-08-01 00:00:00,MAT030,SUP005,Apex Industrial 05,157.97,6,2025-08-03 00:00:00,Non-compliant,Compliant,Apex Industrial 05,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0062,2025-08-01 00:00:00,MAT030,SUP019,Orion Manufacturing 19,147.91,31,2025-08-08 00:00:00,Compliant,Conditional,Apex Industrial 05,Not Selected,Lower weighted score
+RFQ0063,2025-01-19 00:00:00,MAT008,SUP024,Orion Manufacturing 24,106.24,26,2025-01-25 00:00:00,Conditional,Conditional,Prime Systems 08,Not Selected,Lower weighted score
+RFQ0063,2025-01-19 00:00:00,MAT008,SUP008,Prime Systems 08,141.24,11,2025-01-24 00:00:00,Compliant,Non-compliant,Prime Systems 08,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0064,2025-02-12 00:00:00,MAT011,SUP014,Orion Manufacturing 14,539.21,37,2025-02-13 00:00:00,Compliant,Conditional,Apex Industrial 10,Not Selected,Lower weighted score
+RFQ0064,2025-02-12 00:00:00,MAT011,SUP010,Apex Industrial 10,471.36,10,2025-02-15 00:00:00,Compliant,Compliant,Apex Industrial 10,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0065,2025-12-13 00:00:00,MAT004,SUP014,Orion Manufacturing 14,597.51,26,2025-12-20 00:00:00,Compliant,Compliant,Orion Manufacturing 14,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0065,2025-12-13 00:00:00,MAT004,SUP013,Prime Systems 13,516.73,31,2025-12-18 00:00:00,Conditional,Non-compliant,Orion Manufacturing 14,Not Selected,Lower weighted score
+RFQ0066,2025-07-18 00:00:00,MAT034,SUP005,Apex Industrial 05,101.94,29,2025-07-20 00:00:00,Non-compliant,Conditional,Nova Components 11,Not Selected,Lower weighted score
+RFQ0066,2025-07-18 00:00:00,MAT034,SUP011,Nova Components 11,101.82,7,2025-07-24 00:00:00,Compliant,Non-compliant,Nova Components 11,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0067,2025-12-15 00:00:00,MAT050,SUP008,Prime Systems 08,160.09,27,2025-12-20 00:00:00,Compliant,Non-compliant,Vertex Materials 07,Not Selected,Lower weighted score
+RFQ0067,2025-12-15 00:00:00,MAT050,SUP007,Vertex Materials 07,139.33,7,2025-12-16 00:00:00,Compliant,Conditional,Vertex Materials 07,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0068,2025-07-14 00:00:00,MAT023,SUP001,Nova Components 01,88.28,47,2025-07-22 00:00:00,Compliant,Compliant,Nova Components 01,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0068,2025-07-14 00:00:00,MAT023,SUP013,Prime Systems 13,77.53,46,2025-07-17 00:00:00,Non-compliant,Non-compliant,Nova Components 01,Not Selected,Lower weighted score
+RFQ0069,2025-01-05 00:00:00,MAT032,SUP025,Apex Industrial 25,932.01,16,2025-01-13 00:00:00,Compliant,Non-compliant,Apex Industrial 25,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0069,2025-01-05 00:00:00,MAT032,SUP012,Vertex Materials 12,901.8,42,2025-01-12 00:00:00,Non-compliant,Compliant,Apex Industrial 25,Not Selected,Lower weighted score
+RFQ0070,2025-08-28 00:00:00,MAT040,SUP009,Orion Manufacturing 09,836.26,40,2025-09-01 00:00:00,Non-compliant,Compliant,Nova Components 01,Not Selected,Lower weighted score
+RFQ0070,2025-08-28 00:00:00,MAT040,SUP001,Nova Components 01,675.23,25,2025-08-29 00:00:00,Non-compliant,Compliant,Nova Components 01,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0071,2025-04-06 00:00:00,MAT001,SUP016,Nova Components 16,319.05,8,2025-04-08 00:00:00,Non-compliant,Compliant,Nova Components 16,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0071,2025-04-06 00:00:00,MAT001,SUP011,Nova Components 11,358.86,44,2025-04-09 00:00:00,Conditional,Conditional,Nova Components 16,Not Selected,Lower weighted score
+RFQ0072,2025-09-10 00:00:00,MAT047,SUP012,Vertex Materials 12,775.95,33,2025-09-16 00:00:00,Compliant,Conditional,Vertex Materials 12,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0072,2025-09-10 00:00:00,MAT047,SUP021,Nova Components 21,782.09,43,2025-09-16 00:00:00,Compliant,Non-compliant,Vertex Materials 12,Not Selected,Lower weighted score
+RFQ0073,2025-07-21 00:00:00,MAT013,SUP012,Vertex Materials 12,252.71,44,2025-07-29 00:00:00,Non-compliant,Conditional,Vertex Materials 22,Not Selected,Lower weighted score
+RFQ0073,2025-07-21 00:00:00,MAT013,SUP022,Vertex Materials 22,216.26,46,2025-07-25 00:00:00,Conditional,Compliant,Vertex Materials 22,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0074,2025-07-22 00:00:00,MAT043,SUP017,Vertex Materials 17,784.03,24,2025-07-29 00:00:00,Non-compliant,Non-compliant,Nova Components 11,Not Selected,Lower weighted score
+RFQ0074,2025-07-22 00:00:00,MAT043,SUP011,Nova Components 11,810.43,40,2025-07-28 00:00:00,Conditional,Compliant,Nova Components 11,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0075,2025-02-10 00:00:00,MAT025,SUP008,Prime Systems 08,762.37,22,2025-02-13 00:00:00,Conditional,Compliant,Prime Systems 08,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0075,2025-02-10 00:00:00,MAT025,SUP011,Nova Components 11,889.58,49,2025-02-12 00:00:00,Conditional,Compliant,Prime Systems 08,Not Selected,Lower weighted score
+RFQ0076,2025-01-05 00:00:00,MAT043,SUP020,Apex Industrial 20,707.28,39,2025-01-07 00:00:00,Compliant,Compliant,Apex Industrial 20,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0076,2025-01-05 00:00:00,MAT043,SUP005,Apex Industrial 05,623.9,44,2025-01-10 00:00:00,Non-compliant,Compliant,Apex Industrial 20,Not Selected,Lower weighted score
+RFQ0077,2025-02-21 00:00:00,MAT010,SUP016,Nova Components 16,397.84,35,2025-03-01 00:00:00,Compliant,Conditional,Vertex Materials 12,Not Selected,Lower weighted score
+RFQ0077,2025-02-21 00:00:00,MAT010,SUP012,Vertex Materials 12,484.01,38,2025-02-22 00:00:00,Compliant,Compliant,Vertex Materials 12,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0078,2025-04-02 00:00:00,MAT039,SUP001,Nova Components 01,541.54,44,2025-04-05 00:00:00,Compliant,Compliant,Orion Manufacturing 14,Not Selected,Lower weighted score
+RFQ0078,2025-04-02 00:00:00,MAT039,SUP014,Orion Manufacturing 14,567.99,10,2025-04-06 00:00:00,Compliant,Compliant,Orion Manufacturing 14,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0079,2025-03-07 00:00:00,MAT041,SUP011,Nova Components 11,385.61,7,2025-03-08 00:00:00,Conditional,Compliant,Nova Components 11,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0079,2025-03-07 00:00:00,MAT041,SUP018,Prime Systems 18,443.48,44,2025-03-12 00:00:00,Conditional,Compliant,Nova Components 11,Not Selected,Lower weighted score
+RFQ0080,2025-11-20 00:00:00,MAT032,SUP007,Vertex Materials 07,915.26,28,2025-11-25 00:00:00,Compliant,Conditional,Apex Industrial 20,Not Selected,Lower weighted score
+RFQ0080,2025-11-20 00:00:00,MAT032,SUP020,Apex Industrial 20,870.5,35,2025-11-27 00:00:00,Non-compliant,Compliant,Apex Industrial 20,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0081,2025-01-02 00:00:00,MAT038,SUP007,Vertex Materials 07,308.42,22,2025-01-08 00:00:00,Non-compliant,Compliant,Vertex Materials 07,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0081,2025-01-02 00:00:00,MAT038,SUP012,Vertex Materials 12,247.16,25,2025-01-03 00:00:00,Conditional,Non-compliant,Vertex Materials 07,Not Selected,Lower weighted score
+RFQ0082,2025-10-11 00:00:00,MAT003,SUP020,Apex Industrial 20,294.63,6,2025-10-15 00:00:00,Conditional,Non-compliant,Nova Components 21,Not Selected,Lower weighted score
+RFQ0082,2025-10-11 00:00:00,MAT003,SUP021,Nova Components 21,296.44,53,2025-10-18 00:00:00,Compliant,Compliant,Nova Components 21,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0083,2025-03-31 00:00:00,MAT046,SUP018,Prime Systems 18,829.07,21,2025-04-08 00:00:00,Compliant,Compliant,Prime Systems 18,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0083,2025-03-31 00:00:00,MAT046,SUP008,Prime Systems 08,800.34,28,2025-04-02 00:00:00,Compliant,Compliant,Prime Systems 18,Not Selected,Lower weighted score
+RFQ0084,2025-03-19 00:00:00,MAT038,SUP015,Apex Industrial 15,307.24,11,2025-03-22 00:00:00,Compliant,Non-compliant,Apex Industrial 15,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0084,2025-03-19 00:00:00,MAT038,SUP020,Apex Industrial 20,319.34,19,2025-03-27 00:00:00,Compliant,Non-compliant,Apex Industrial 15,Not Selected,Lower weighted score
+RFQ0085,2025-04-11 00:00:00,MAT014,SUP019,Orion Manufacturing 19,762.12,41,2025-04-18 00:00:00,Non-compliant,Compliant,Orion Manufacturing 19,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0085,2025-04-11 00:00:00,MAT014,SUP021,Nova Components 21,572.77,26,2025-04-14 00:00:00,Non-compliant,Conditional,Orion Manufacturing 19,Not Selected,Lower weighted score
+RFQ0086,2025-02-20 00:00:00,MAT008,SUP003,Prime Systems 03,106.62,21,2025-02-28 00:00:00,Compliant,Non-compliant,Orion Manufacturing 24,Not Selected,Lower weighted score
+RFQ0086,2025-02-20 00:00:00,MAT008,SUP024,Orion Manufacturing 24,118.02,24,2025-02-24 00:00:00,Compliant,Compliant,Orion Manufacturing 24,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0087,2025-08-08 00:00:00,MAT014,SUP016,Nova Components 16,614.22,29,2025-08-11 00:00:00,Compliant,Compliant,Nova Components 16,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0087,2025-08-08 00:00:00,MAT014,SUP001,Nova Components 01,556.2,27,2025-08-13 00:00:00,Compliant,Conditional,Nova Components 16,Not Selected,Lower weighted score
+RFQ0088,2025-05-21 00:00:00,MAT049,SUP009,Orion Manufacturing 09,790.57,20,2025-05-28 00:00:00,Compliant,Compliant,Orion Manufacturing 09,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0088,2025-05-21 00:00:00,MAT049,SUP005,Apex Industrial 05,813.49,24,2025-05-29 00:00:00,Conditional,Compliant,Orion Manufacturing 09,Not Selected,Lower weighted score
+RFQ0089,2025-03-12 00:00:00,MAT026,SUP021,Nova Components 21,947.2,6,2025-03-14 00:00:00,Compliant,Non-compliant,Nova Components 21,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0089,2025-03-12 00:00:00,MAT026,SUP015,Apex Industrial 15,827.85,35,2025-03-17 00:00:00,Conditional,Compliant,Nova Components 21,Not Selected,Lower weighted score
+RFQ0090,2025-03-23 00:00:00,MAT047,SUP022,Vertex Materials 22,699.81,28,2025-03-28 00:00:00,Conditional,Conditional,Nova Components 06,Not Selected,Lower weighted score
+RFQ0090,2025-03-23 00:00:00,MAT047,SUP006,Nova Components 06,848.06,17,2025-03-29 00:00:00,Compliant,Compliant,Nova Components 06,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0091,2025-04-24 00:00:00,MAT006,SUP001,Nova Components 01,705.63,46,2025-04-29 00:00:00,Compliant,Compliant,Nova Components 01,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0091,2025-04-24 00:00:00,MAT006,SUP022,Vertex Materials 22,800.41,41,2025-04-30 00:00:00,Conditional,Non-compliant,Nova Components 01,Not Selected,Lower weighted score
+RFQ0092,2025-03-23 00:00:00,MAT002,SUP014,Orion Manufacturing 14,636.68,20,2025-03-24 00:00:00,Compliant,Conditional,Apex Industrial 05,Not Selected,Lower weighted score
+RFQ0092,2025-03-23 00:00:00,MAT002,SUP005,Apex Industrial 05,561.9,23,2025-03-29 00:00:00,Compliant,Compliant,Apex Industrial 05,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0093,2025-08-08 00:00:00,MAT026,SUP010,Apex Industrial 10,929.11,37,2025-08-11 00:00:00,Compliant,Compliant,Apex Industrial 10,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0093,2025-08-08 00:00:00,MAT026,SUP016,Nova Components 16,726.36,26,2025-08-12 00:00:00,Conditional,Non-compliant,Apex Industrial 10,Not Selected,Lower weighted score
+RFQ0094,2025-06-08 00:00:00,MAT002,SUP023,Prime Systems 23,500.11,21,2025-06-13 00:00:00,Compliant,Compliant,Prime Systems 23,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0094,2025-06-08 00:00:00,MAT002,SUP015,Apex Industrial 15,588.73,28,2025-06-11 00:00:00,Compliant,Compliant,Prime Systems 23,Not Selected,Lower weighted score
+RFQ0095,2025-04-13 00:00:00,MAT014,SUP004,Orion Manufacturing 04,646.11,55,2025-04-14 00:00:00,Compliant,Conditional,Vertex Materials 02,Not Selected,Lower weighted score
+RFQ0095,2025-04-13 00:00:00,MAT014,SUP002,Vertex Materials 02,655.33,41,2025-04-18 00:00:00,Conditional,Compliant,Vertex Materials 02,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0096,2025-10-05 00:00:00,MAT048,SUP004,Orion Manufacturing 04,657.94,39,2025-10-11 00:00:00,Compliant,Conditional,Nova Components 11,Not Selected,Lower weighted score
+RFQ0096,2025-10-05 00:00:00,MAT048,SUP011,Nova Components 11,690.63,11,2025-10-12 00:00:00,Conditional,Compliant,Nova Components 11,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0097,2025-06-02 00:00:00,MAT050,SUP010,Apex Industrial 10,140.71,55,2025-06-05 00:00:00,Non-compliant,Compliant,Vertex Materials 12,Not Selected,Lower weighted score
+RFQ0097,2025-06-02 00:00:00,MAT050,SUP012,Vertex Materials 12,127.86,25,2025-06-07 00:00:00,Compliant,Compliant,Vertex Materials 12,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0098,2025-09-24 00:00:00,MAT048,SUP005,Apex Industrial 05,873.36,16,2025-09-27 00:00:00,Conditional,Conditional,Vertex Materials 07,Not Selected,Lower weighted score
+RFQ0098,2025-09-24 00:00:00,MAT048,SUP007,Vertex Materials 07,837.37,37,2025-09-29 00:00:00,Compliant,Non-compliant,Vertex Materials 07,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0099,2025-12-08 00:00:00,MAT008,SUP011,Nova Components 11,124.85,45,2025-12-15 00:00:00,Compliant,Non-compliant,Apex Industrial 20,Not Selected,Lower weighted score
+RFQ0099,2025-12-08 00:00:00,MAT008,SUP020,Apex Industrial 20,123.66,7,2025-12-13 00:00:00,Compliant,Non-compliant,Apex Industrial 20,Selected,Best weighted value score; lowest price is not the only criterion
+RFQ0100,2025-12-17 00:00:00,MAT012,SUP019,Orion Manufacturing 19,653.74,46,2025-12-19 00:00:00,Non-compliant,Non-compliant,Prime Systems 08,Not Selected,Lower weighted score
+RFQ0100,2025-12-17 00:00:00,MAT012,SUP008,Prime Systems 08,608.57,27,2025-12-21 00:00:00,Non-compliant,Conditional,Prime Systems 08,Selected,Best weighted value score; lowest price is not the only criterion

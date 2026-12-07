@@ -1,0 +1,51 @@
+﻿NPI Project ID,Project Name,Material ID,Supplier ID,Milestone Name,Planned Date,Actual Date,Milestone Status,Responsible Owner,Risk Level,Comments
+NPI001,Platform Launch 01,MAT042,SUP007,Supplier Nomination,2025-03-18 00:00:00,,Pending,Buyer 04,Medium,Synthetic milestone record
+NPI002,Platform Launch 02,MAT020,SUP001,Pilot Build,2025-07-02 00:00:00,2025-07-04 00:00:00,Completed,Buyer 06,High,Synthetic milestone record
+NPI003,Platform Launch 03,MAT016,SUP001,Tooling Release,2025-11-13 00:00:00,2025-11-10 00:00:00,Completed,Buyer 02,High,Synthetic milestone record
+NPI004,Platform Launch 04,MAT031,SUP018,Production Approval,2025-03-28 00:00:00,2025-04-09 00:00:00,Completed,Buyer 01,Medium,Synthetic milestone record
+NPI005,Platform Launch 05,MAT001,SUP018,Production Approval,2025-11-10 00:00:00,2025-11-10 00:00:00,Completed,Buyer 06,Medium,Synthetic milestone record
+NPI006,Platform Launch 06,MAT029,SUP009,Pilot Build,2025-06-08 00:00:00,2025-06-13 00:00:00,Completed,Buyer 01,Low,Synthetic milestone record
+NPI007,Platform Launch 07,MAT039,SUP004,First Article Inspection,2025-08-23 00:00:00,,Pending,Buyer 02,High,Synthetic milestone record
+NPI008,Platform Launch 08,MAT001,SUP025,First Article Inspection,2025-07-09 00:00:00,2025-07-14 00:00:00,Completed,Buyer 01,Low,Synthetic milestone record
+NPI009,Platform Launch 09,MAT023,SUP024,Supplier Nomination,2025-04-12 00:00:00,2025-04-14 00:00:00,Completed,Buyer 06,Low,Synthetic milestone record
+NPI010,Platform Launch 10,MAT018,SUP001,Supplier Nomination,2025-06-01 00:00:00,2025-06-03 00:00:00,Completed,Buyer 04,Medium,Synthetic milestone record
+NPI011,Platform Launch 11,MAT045,SUP004,Tooling Release,2025-05-27 00:00:00,2025-05-29 00:00:00,Completed,Buyer 02,Medium,Synthetic milestone record
+NPI012,Platform Launch 12,MAT011,SUP011,First Article Inspection,2025-04-19 00:00:00,2025-05-01 00:00:00,Completed,Buyer 02,Low,Synthetic milestone record
+NPI013,Platform Launch 13,MAT021,SUP017,Production Approval,2025-10-27 00:00:00,,Pending,Buyer 08,Low,Synthetic milestone record
+NPI014,Platform Launch 14,MAT001,SUP010,Tooling Release,2025-07-09 00:00:00,2025-07-14 00:00:00,Completed,Buyer 05,Medium,Synthetic milestone record
+NPI015,Platform Launch 15,MAT003,SUP007,First Article Inspection,2025-06-23 00:00:00,2025-06-25 00:00:00,Completed,Buyer 02,Low,Synthetic milestone record
+NPI016,Platform Launch 16,MAT022,SUP011,Design Freeze,2025-07-10 00:00:00,,Pending,Buyer 04,Medium,Synthetic milestone record
+NPI017,Platform Launch 17,MAT029,SUP006,Supplier Nomination,2025-08-24 00:00:00,2025-08-24 00:00:00,Completed,Buyer 01,Low,Synthetic milestone record
+NPI018,Platform Launch 18,MAT013,SUP008,Production Approval,2025-06-29 00:00:00,2025-07-04 00:00:00,Completed,Buyer 04,High,Synthetic milestone record
+NPI019,Platform Launch 19,MAT025,SUP024,Supplier Nomination,2025-08-31 00:00:00,2025-09-05 00:00:00,Completed,Buyer 04,Low,Synthetic milestone record
+NPI020,Platform Launch 20,MAT022,SUP016,Tooling Release,2025-01-19 00:00:00,2025-01-16 00:00:00,Completed,Buyer 03,Low,Synthetic milestone record
+NPI021,Platform Launch 21,MAT033,SUP004,Production Approval,2025-03-23 00:00:00,2025-03-20 00:00:00,Completed,Buyer 07,Low,Synthetic milestone record
+NPI022,Platform Launch 22,MAT017,SUP019,Design Freeze,2025-01-03 00:00:00,2025-01-05 00:00:00,Completed,Buyer 05,Low,Synthetic milestone record
+NPI023,Platform Launch 23,MAT026,SUP002,Supplier Nomination,2025-07-27 00:00:00,,Pending,Buyer 02,Low,Synthetic milestone record
+NPI024,Platform Launch 24,MAT037,SUP017,Tooling Release,2025-10-27 00:00:00,2025-10-24 00:00:00,Completed,Buyer 02,High,Synthetic milestone record
+NPI025,Platform Launch 25,MAT025,SUP006,Production Approval,2025-06-22 00:00:00,2025-06-19 00:00:00,Completed,Buyer 04,Low,Synthetic milestone record
+NPI026,Platform Launch 26,MAT049,SUP023,First Article Inspection,2025-03-16 00:00:00,2025-03-28 00:00:00,Completed,Buyer 02,Low,Synthetic milestone record
+NPI027,Platform Launch 27,MAT046,SUP004,Pilot Build,2025-06-21 00:00:00,2025-06-18 00:00:00,Completed,Buyer 08,Low,Synthetic milestone record
+NPI028,Platform Launch 28,MAT049,SUP012,First Article Inspection,2025-04-22 00:00:00,2025-05-04 00:00:00,Completed,Buyer 06,High,Synthetic milestone record
+NPI029,Platform Launch 29,MAT025,SUP009,First Article Inspection,2025-10-07 00:00:00,2025-10-12 00:00:00,Completed,Buyer 07,Low,Synthetic milestone record
+NPI030,Platform Launch 30,MAT002,SUP021,First Article Inspection,2025-08-26 00:00:00,2025-09-07 00:00:00,Completed,Buyer 04,Low,Synthetic milestone record
+NPI031,Platform Launch 31,MAT040,SUP018,Tooling Release,2025-09-21 00:00:00,2025-09-18 00:00:00,Completed,Buyer 08,Low,Synthetic milestone record
+NPI032,Platform Launch 32,MAT047,SUP010,Pilot Build,2025-01-28 00:00:00,2025-01-25 00:00:00,Completed,Buyer 04,Medium,Synthetic milestone record
+NPI033,Platform Launch 33,MAT014,SUP006,Tooling Release,2025-09-25 00:00:00,2025-09-27 00:00:00,Completed,Buyer 02,Medium,Synthetic milestone record
+NPI034,Platform Launch 34,MAT018,SUP005,Design Freeze,2025-10-05 00:00:00,,Pending,Buyer 03,High,Synthetic milestone record
+NPI035,Platform Launch 35,MAT039,SUP010,Supplier Nomination,2025-06-26 00:00:00,2025-07-01 00:00:00,Completed,Buyer 06,Low,Synthetic milestone record
+NPI036,Platform Launch 36,MAT050,SUP018,Pilot Build,2025-04-06 00:00:00,2025-04-06 00:00:00,Completed,Buyer 06,Medium,Synthetic milestone record
+NPI037,Platform Launch 37,MAT029,SUP025,Pilot Build,2025-03-21 00:00:00,2025-03-21 00:00:00,Completed,Buyer 04,Medium,Synthetic milestone record
+NPI038,Platform Launch 38,MAT038,SUP011,Production Approval,2025-06-17 00:00:00,,Pending,Buyer 05,Low,Synthetic milestone record
+NPI039,Platform Launch 39,MAT039,SUP017,Supplier Nomination,2025-03-25 00:00:00,2025-03-27 00:00:00,Completed,Buyer 01,Low,Synthetic milestone record
+NPI040,Platform Launch 40,MAT001,SUP006,Pilot Build,2025-03-16 00:00:00,2025-03-28 00:00:00,Completed,Buyer 05,Medium,Synthetic milestone record
+NPI041,Platform Launch 41,MAT034,SUP017,Tooling Release,2025-08-06 00:00:00,,Pending,Buyer 08,High,Synthetic milestone record
+NPI042,Platform Launch 42,MAT012,SUP009,Design Freeze,2025-06-09 00:00:00,2025-06-14 00:00:00,Completed,Buyer 02,Medium,Synthetic milestone record
+NPI043,Platform Launch 43,MAT006,SUP020,First Article Inspection,2025-10-04 00:00:00,2025-10-01 00:00:00,Completed,Buyer 02,Low,Synthetic milestone record
+NPI044,Platform Launch 44,MAT027,SUP002,Supplier Nomination,2025-09-05 00:00:00,2025-09-05 00:00:00,Completed,Buyer 08,High,Synthetic milestone record
+NPI045,Platform Launch 45,MAT042,SUP024,Tooling Release,2025-10-17 00:00:00,2025-10-14 00:00:00,Completed,Buyer 05,Medium,Synthetic milestone record
+NPI046,Platform Launch 46,MAT049,SUP008,Design Freeze,2025-10-13 00:00:00,2025-10-25 00:00:00,Completed,Buyer 01,Low,Synthetic milestone record
+NPI047,Platform Launch 47,MAT011,SUP012,Design Freeze,2025-04-18 00:00:00,2025-04-15 00:00:00,Completed,Buyer 02,Medium,Synthetic milestone record
+NPI048,Platform Launch 48,MAT047,SUP024,Tooling Release,2025-07-29 00:00:00,2025-07-26 00:00:00,Completed,Buyer 02,Medium,Synthetic milestone record
+NPI049,Platform Launch 49,MAT001,SUP021,Supplier Nomination,2025-08-03 00:00:00,,Pending,Buyer 02,Medium,Synthetic milestone record
+NPI050,Platform Launch 50,MAT028,SUP006,First Article Inspection,2025-03-02 00:00:00,2025-03-07 00:00:00,Completed,Buyer 08,Low,Synthetic milestone record

@@ -1,0 +1,26 @@
+﻿Supplier ID,Supplier Name,Supplier Category,Country,Region,Contact Person,Supplier Status,Contract Status,Lead Time,Payment Terms
+SUP001,Nova Components 01,Components,USA,North America,Contact 01,Active,Active,12,Net 30
+SUP002,Vertex Materials 02,Components,Germany,Europe,Contact 02,Active,Active,22,Net 30
+SUP003,Prime Systems 03,Direct Material,Japan,Asia Pacific,Contact 03,Active,Expiring,15,Net 60
+SUP004,Orion Manufacturing 04,Logistics,India,India,Contact 04,Under Review,Expiring,16,Net 45
+SUP005,Apex Industrial 05,Services,China,North America,Contact 05,Active,Active,27,Net 45
+SUP006,Nova Components 06,Direct Material,Mexico,Europe,Contact 06,Active,Expiring,33,Net 45
+SUP007,Vertex Materials 07,Direct Material,South Korea,Asia Pacific,Contact 07,Active,No Contract,41,Net 30
+SUP008,Prime Systems 08,Services,UK,India,Contact 08,Active,Expiring,17,Net 60
+SUP009,Orion Manufacturing 09,Logistics,USA,North America,Contact 09,Active,Active,34,Net 60
+SUP010,Apex Industrial 10,Direct Material,Germany,Europe,Contact 10,Active,Active,30,Net 30
+SUP011,Nova Components 11,Services,Japan,Asia Pacific,Contact 11,Active,Active,32,Net 30
+SUP012,Vertex Materials 12,Components,India,India,Contact 12,Under Review,Active,38,Net 30
+SUP013,Prime Systems 13,Services,China,North America,Contact 13,Active,No Contract,43,Net 60
+SUP014,Orion Manufacturing 14,Logistics,Mexico,Europe,Contact 14,Active,Expiring,22,Net 60
+SUP015,Apex Industrial 15,Components,South Korea,Asia Pacific,Contact 15,Active,Active,8,Net 60
+SUP016,Nova Components 16,Logistics,UK,India,Contact 16,Active,Expiring,7,Net 60
+SUP017,Vertex Materials 17,Services,USA,North America,Contact 17,Active,No Contract,18,Net 60
+SUP018,Prime Systems 18,Direct Material,Germany,Europe,Contact 18,Active,Expiring,39,Net 45
+SUP019,Orion Manufacturing 19,Components,Japan,Asia Pacific,Contact 19,Active,Active,8,Net 45
+SUP020,Apex Industrial 20,Components,India,India,Contact 20,Active,No Contract,44,Net 45
+SUP021,Nova Components 21,Logistics,China,North America,Contact 21,Active,Expiring,33,Net 45
+SUP022,Vertex Materials 22,Direct Material,Mexico,Europe,Contact 22,Active,Expiring,44,Net 30
+SUP023,Prime Systems 23,Services,South Korea,Asia Pacific,Contact 23,Active,No Contract,21,Net 30
+SUP024,Orion Manufacturing 24,Components,UK,India,Contact 24,Active,No Contract,30,Net 60
+SUP025,Apex Industrial 25,Direct Material,USA,North America,Contact 25,Under Review,Expiring,21,Net 45

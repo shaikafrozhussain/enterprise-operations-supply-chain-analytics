@@ -1,0 +1,51 @@
+﻿Material ID,Material Description,Material Category,Unit of Measure,Standard Cost,Criticality,Reorder Level,Safety Stock
+MAT001,Metals component 01,Metals,EA,299.69,Medium,235,87
+MAT002,Electrical component 02,Electrical,EA,581.33,Low,273,90
+MAT003,Hydraulics component 03,Hydraulics,EA,257.53,High,148,85
+MAT004,Fasteners component 04,Fasteners,EA,560.14,High,94,33
+MAT005,Plastics component 05,Plastics,KG,42.44,Medium,139,41
+MAT006,Packaging component 06,Packaging,M,652.69,High,179,36
+MAT007,Machined Parts component 07,Machined Parts,SET,116.8,Medium,95,30
+MAT008,Bearings component 08,Bearings,KG,115.33,Low,180,47
+MAT009,Metals component 09,Metals,SET,231.4,Low,182,97
+MAT010,Electrical component 10,Electrical,M,413.88,High,212,83
+MAT011,Hydraulics component 11,Hydraulics,M,456.83,High,173,85
+MAT012,Fasteners component 12,Fasteners,KG,695.5,Medium,266,86
+MAT013,Plastics component 13,Plastics,KG,248.41,High,287,78
+MAT014,Packaging component 14,Packaging,EA,648.89,Medium,185,41
+MAT015,Machined Parts component 15,Machined Parts,SET,769.28,High,116,81
+MAT016,Bearings component 16,Bearings,KG,470.94,Low,115,84
+MAT017,Metals component 17,Metals,EA,608.82,High,299,33
+MAT018,Electrical component 18,Electrical,EA,514.12,Medium,146,56
+MAT019,Hydraulics component 19,Hydraulics,EA,571.17,Medium,206,78
+MAT020,Fasteners component 20,Fasteners,M,155.95,High,212,65
+MAT021,Plastics component 21,Plastics,M,762.28,Low,224,96
+MAT022,Packaging component 22,Packaging,SET,771.16,Low,225,74
+MAT023,Machined Parts component 23,Machined Parts,KG,80.6,Low,80,29
+MAT024,Bearings component 24,Bearings,SET,347.98,Low,193,51
+MAT025,Metals component 25,Metals,M,819.97,High,224,57
+MAT026,Electrical component 26,Electrical,SET,807.69,Low,238,55
+MAT027,Hydraulics component 27,Hydraulics,M,261.31,Low,154,60
+MAT028,Fasteners component 28,Fasteners,SET,507.18,Medium,155,80
+MAT029,Plastics component 29,Plastics,M,383.31,Low,293,58
+MAT030,Packaging component 30,Packaging,EA,131.6,Low,263,57
+MAT031,Machined Parts component 31,Machined Parts,M,161.74,Medium,267,49
+MAT032,Bearings component 32,Bearings,M,843.11,Low,245,50
+MAT033,Metals component 33,Metals,SET,192.51,Medium,262,29
+MAT034,Electrical component 34,Electrical,KG,114.35,Medium,162,60
+MAT035,Hydraulics component 35,Hydraulics,SET,300.67,Medium,211,34
+MAT036,Fasteners component 36,Fasteners,EA,798.56,Medium,233,71
+MAT037,Plastics component 37,Plastics,M,35.11,Low,105,89
+MAT038,Packaging component 38,Packaging,SET,263.24,High,217,64
+MAT039,Machined Parts component 39,Machined Parts,SET,459.27,Low,261,31
+MAT040,Bearings component 40,Bearings,M,687.19,Low,85,92
+MAT041,Metals component 41,Metals,M,373.44,High,268,83
+MAT042,Electrical component 42,Electrical,SET,768.81,High,259,26
+MAT043,Hydraulics component 43,Hydraulics,SET,671.87,High,176,63
+MAT044,Fasteners component 44,Fasteners,KG,412.05,Low,201,94
+MAT045,Plastics component 45,Plastics,KG,828.61,High,191,65
+MAT046,Packaging component 46,Packaging,M,682.75,High,226,27
+MAT047,Machined Parts component 47,Machined Parts,SET,760.31,High,286,65
+MAT048,Bearings component 48,Bearings,EA,705.24,High,299,73
+MAT049,Metals component 49,Metals,EA,743.68,Medium,83,94
+MAT050,Electrical component 50,Electrical,M,132.46,Low,226,84

@@ -1,0 +1,101 @@
+﻿Action ID,Issue Date,Supplier ID,PO ID,Issue Category,Issue Description,Priority,Action Owner,Target Closure Date,Actual Closure Date,Action Status,Escalation Required
+ACT0001,2025-07-19 00:00:00,SUP020,PO00954,Inventory,Late delivery affecting plan,Critical,Buyer 01,2025-08-01 00:00:00,2025-08-16 00:00:00,Closed,No
+ACT0002,2025-02-25 00:00:00,SUP025,PO00906,Quality,Recurring defect,Critical,Buyer 07,2025-03-10 00:00:00,,In Progress,No
+ACT0003,2025-10-09 00:00:00,SUP013,PO00627,Cost,Capacity constraint,Critical,Buyer 03,2025-10-23 00:00:00,,In Progress,Yes
+ACT0004,2025-07-05 00:00:00,SUP015,PO00147,Cost,Missing compliance documents,Low,Buyer 04,2025-07-25 00:00:00,2025-07-23 00:00:00,Closed,No
+ACT0005,2025-10-30 00:00:00,SUP003,PO00074,Cost,Price variance review,High,Buyer 04,2025-11-21 00:00:00,,Open,No
+ACT0006,2025-01-28 00:00:00,SUP025,PO00683,Delivery,Capacity constraint,Critical,Buyer 01,2025-02-12 00:00:00,,In Progress,No
+ACT0007,2025-02-22 00:00:00,SUP017,PO00425,Documentation,Low stock,Low,Buyer 08,2025-03-17 00:00:00,2025-03-14 00:00:00,Closed,No
+ACT0008,2025-09-17 00:00:00,SUP018,PO00759,Delivery,Price variance review,Critical,Buyer 08,2025-09-28 00:00:00,,In Progress,No
+ACT0009,2025-08-06 00:00:00,SUP014,PO00415,Delivery,Price variance review,Low,Buyer 05,2025-08-15 00:00:00,,Open,No
+ACT0010,2025-12-07 00:00:00,SUP014,PO00270,Quality,Capacity constraint,Medium,Buyer 03,2025-12-25 00:00:00,2025-12-23 00:00:00,Closed,No
+ACT0011,2025-08-11 00:00:00,SUP003,PO00041,Inventory,Capacity constraint,Medium,Buyer 05,2025-09-03 00:00:00,2025-08-31 00:00:00,Closed,No
+ACT0012,2025-05-25 00:00:00,SUP002,PO00161,Capacity,Late delivery affecting plan,Medium,Buyer 08,2025-05-29 00:00:00,2025-06-20 00:00:00,Closed,No
+ACT0013,2025-05-19 00:00:00,SUP008,PO00939,Documentation,Low stock,Medium,Buyer 03,2025-05-30 00:00:00,,In Progress,No
+ACT0014,2025-04-11 00:00:00,SUP015,PO00800,Capacity,Low stock,Low,Buyer 05,2025-04-23 00:00:00,2025-05-13 00:00:00,Closed,No
+ACT0015,2025-11-30 00:00:00,SUP007,PO00371,Delivery,Capacity constraint,Low,Buyer 04,2025-12-11 00:00:00,2026-01-02 00:00:00,Closed,No
+ACT0016,2025-10-26 00:00:00,SUP003,PO00711,Capacity,Capacity constraint,Critical,Buyer 02,2025-11-08 00:00:00,,Open,No
+ACT0017,2025-01-31 00:00:00,SUP001,PO00420,Quality,Price variance review,Low,Buyer 04,2025-02-09 00:00:00,2025-03-06 00:00:00,Closed,No
+ACT0018,2025-03-22 00:00:00,SUP014,PO00234,Capacity,Capacity constraint,Low,Buyer 02,2025-03-26 00:00:00,,In Progress,Yes
+ACT0019,2025-01-21 00:00:00,SUP024,PO00337,Cost,Late delivery affecting plan,Low,Buyer 07,2025-02-03 00:00:00,2025-02-03 00:00:00,Closed,No
+ACT0020,2025-10-09 00:00:00,SUP025,PO00634,Delivery,Missing compliance documents,Critical,Buyer 08,2025-10-30 00:00:00,2025-10-20 00:00:00,Closed,No
+ACT0021,2025-06-28 00:00:00,SUP010,PO00572,Documentation,Capacity constraint,High,Buyer 07,2025-07-14 00:00:00,,In Progress,No
+ACT0022,2025-12-10 00:00:00,SUP023,PO00419,Documentation,Late delivery affecting plan,Medium,Buyer 02,2025-12-24 00:00:00,2026-01-07 00:00:00,Closed,No
+ACT0023,2025-11-04 00:00:00,SUP023,PO00157,Documentation,Price variance review,Low,Buyer 03,2025-11-22 00:00:00,,Open,No
+ACT0024,2025-01-19 00:00:00,SUP013,PO00941,Inventory,Late delivery affecting plan,High,Buyer 08,2025-02-07 00:00:00,2025-01-25 00:00:00,Closed,No
+ACT0025,2025-03-30 00:00:00,SUP011,PO00016,Delivery,Capacity constraint,Medium,Buyer 05,2025-04-03 00:00:00,,In Progress,Yes
+ACT0026,2025-08-16 00:00:00,SUP002,PO00541,Delivery,Low stock,High,Buyer 01,2025-09-03 00:00:00,,In Progress,Yes
+ACT0027,2025-03-25 00:00:00,SUP009,PO00266,Cost,Recurring defect,High,Buyer 03,2025-04-16 00:00:00,,Open,No
+ACT0028,2025-08-15 00:00:00,SUP020,PO00805,Inventory,Recurring defect,Low,Buyer 02,2025-08-24 00:00:00,,In Progress,No
+ACT0029,2025-06-18 00:00:00,SUP013,PO00977,Delivery,Missing compliance documents,Low,Buyer 04,2025-07-06 00:00:00,,Open,No
+ACT0030,2025-04-06 00:00:00,SUP005,PO00596,Documentation,Missing compliance documents,High,Buyer 07,2025-04-21 00:00:00,,Open,No
+ACT0031,2025-09-10 00:00:00,SUP006,PO00391,Inventory,Recurring defect,High,Buyer 04,2025-09-23 00:00:00,2025-10-02 00:00:00,Closed,No
+ACT0032,2025-10-26 00:00:00,SUP003,PO00768,Inventory,Capacity constraint,Critical,Buyer 08,2025-11-20 00:00:00,,In Progress,No
+ACT0033,2025-04-10 00:00:00,SUP012,PO00962,Inventory,Missing compliance documents,Medium,Buyer 07,2025-04-28 00:00:00,,In Progress,No
+ACT0034,2025-03-14 00:00:00,SUP013,PO00768,Documentation,Recurring defect,High,Buyer 03,2025-03-26 00:00:00,,In Progress,No
+ACT0035,2025-07-21 00:00:00,SUP019,PO00584,Cost,Missing compliance documents,Critical,Buyer 07,2025-07-26 00:00:00,2025-08-16 00:00:00,Closed,No
+ACT0036,2025-08-19 00:00:00,SUP025,PO00775,Inventory,Capacity constraint,Medium,Buyer 01,2025-08-26 00:00:00,,Open,Yes
+ACT0037,2025-09-19 00:00:00,SUP014,PO00353,Inventory,Price variance review,Low,Buyer 06,2025-10-02 00:00:00,,Open,Yes
+ACT0038,2025-08-20 00:00:00,SUP022,PO00928,Inventory,Late delivery affecting plan,Low,Buyer 04,2025-09-13 00:00:00,2025-08-31 00:00:00,Closed,No
+ACT0039,2025-10-03 00:00:00,SUP001,PO00356,Documentation,Price variance review,Critical,Buyer 05,2025-10-17 00:00:00,,In Progress,No
+ACT0040,2025-03-03 00:00:00,SUP001,PO00595,Inventory,Recurring defect,Critical,Buyer 01,2025-03-26 00:00:00,2025-04-02 00:00:00,Closed,No
+ACT0041,2025-06-17 00:00:00,SUP018,PO00425,Documentation,Low stock,Medium,Buyer 03,2025-06-25 00:00:00,2025-07-07 00:00:00,Closed,No
+ACT0042,2025-05-15 00:00:00,SUP014,PO00923,Delivery,Missing compliance documents,Low,Buyer 03,2025-05-26 00:00:00,2025-06-04 00:00:00,Closed,No
+ACT0043,2025-01-16 00:00:00,SUP003,PO00871,Inventory,Price variance review,Critical,Buyer 08,2025-02-07 00:00:00,,In Progress,No
+ACT0044,2025-08-16 00:00:00,SUP011,PO00608,Documentation,Price variance review,Critical,Buyer 07,2025-08-31 00:00:00,,In Progress,No
+ACT0045,2025-09-21 00:00:00,SUP017,PO00569,Delivery,Price variance review,Low,Buyer 03,2025-10-07 00:00:00,,Open,No
+ACT0046,2025-01-14 00:00:00,SUP006,PO00006,Inventory,Missing compliance documents,Low,Buyer 06,2025-01-22 00:00:00,,In Progress,Yes
+ACT0047,2025-01-09 00:00:00,SUP004,PO00851,Quality,Missing compliance documents,Critical,Buyer 08,2025-01-24 00:00:00,,Open,No
+ACT0048,2025-11-16 00:00:00,SUP013,PO00218,Quality,Price variance review,Medium,Buyer 04,2025-11-20 00:00:00,,Open,No
+ACT0049,2025-06-23 00:00:00,SUP016,PO00508,Capacity,Price variance review,Critical,Buyer 02,2025-06-26 00:00:00,2025-07-19 00:00:00,Closed,No
+ACT0050,2025-12-12 00:00:00,SUP009,PO00013,Cost,Price variance review,Low,Buyer 04,2025-12-19 00:00:00,,In Progress,No
+ACT0051,2025-07-16 00:00:00,SUP014,PO00364,Quality,Low stock,High,Buyer 04,2025-07-25 00:00:00,,In Progress,No
+ACT0052,2025-10-16 00:00:00,SUP017,PO00654,Delivery,Low stock,High,Buyer 06,2025-10-30 00:00:00,,Open,No
+ACT0053,2025-05-30 00:00:00,SUP021,PO00103,Quality,Late delivery affecting plan,Critical,Buyer 04,2025-06-12 00:00:00,2025-06-05 00:00:00,Closed,No
+ACT0054,2025-08-27 00:00:00,SUP013,PO00294,Delivery,Recurring defect,High,Buyer 05,2025-09-10 00:00:00,,In Progress,No
+ACT0055,2025-10-02 00:00:00,SUP007,PO00397,Delivery,Missing compliance documents,High,Buyer 04,2025-10-14 00:00:00,,In Progress,Yes
+ACT0056,2025-08-22 00:00:00,SUP025,PO00156,Capacity,Late delivery affecting plan,Low,Buyer 01,2025-09-03 00:00:00,,In Progress,No
+ACT0057,2025-08-02 00:00:00,SUP001,PO00667,Capacity,Low stock,Medium,Buyer 08,2025-08-27 00:00:00,,Open,Yes
+ACT0058,2025-10-22 00:00:00,SUP017,PO00420,Delivery,Capacity constraint,Critical,Buyer 04,2025-11-12 00:00:00,2025-11-13 00:00:00,Closed,No
+ACT0059,2025-06-25 00:00:00,SUP020,PO00332,Delivery,Late delivery affecting plan,Low,Buyer 03,2025-07-10 00:00:00,2025-07-19 00:00:00,Closed,No
+ACT0060,2025-10-18 00:00:00,SUP021,PO00996,Delivery,Late delivery affecting plan,Low,Buyer 06,2025-10-24 00:00:00,2025-11-09 00:00:00,Closed,No
+ACT0061,2025-06-19 00:00:00,SUP002,PO00583,Quality,Missing compliance documents,Low,Buyer 08,2025-07-07 00:00:00,,In Progress,No
+ACT0062,2025-05-13 00:00:00,SUP004,PO00300,Documentation,Late delivery affecting plan,Low,Buyer 02,2025-05-22 00:00:00,,Open,Yes
+ACT0063,2025-06-27 00:00:00,SUP001,PO00263,Capacity,Recurring defect,Low,Buyer 05,2025-07-09 00:00:00,,In Progress,Yes
+ACT0064,2025-03-30 00:00:00,SUP021,PO00153,Cost,Missing compliance documents,Medium,Buyer 06,2025-04-21 00:00:00,,Open,No
+ACT0065,2025-09-04 00:00:00,SUP005,PO00504,Capacity,Recurring defect,High,Buyer 01,2025-09-26 00:00:00,,Open,No
+ACT0066,2025-07-14 00:00:00,SUP025,PO00308,Delivery,Late delivery affecting plan,Critical,Buyer 01,2025-07-21 00:00:00,,Open,No
+ACT0067,2025-04-04 00:00:00,SUP013,PO00301,Cost,Price variance review,Critical,Buyer 03,2025-04-11 00:00:00,2025-05-01 00:00:00,Closed,No
+ACT0068,2025-01-25 00:00:00,SUP019,PO00668,Capacity,Late delivery affecting plan,Medium,Buyer 05,2025-02-17 00:00:00,,Open,No
+ACT0069,2025-04-30 00:00:00,SUP025,PO00098,Inventory,Capacity constraint,Low,Buyer 06,2025-05-05 00:00:00,,Open,Yes
+ACT0070,2025-06-16 00:00:00,SUP003,PO00867,Capacity,Missing compliance documents,Low,Buyer 07,2025-06-28 00:00:00,,Open,No
+ACT0071,2025-09-08 00:00:00,SUP024,PO00547,Cost,Low stock,Low,Buyer 08,2025-09-14 00:00:00,,In Progress,No
+ACT0072,2025-05-14 00:00:00,SUP009,PO00602,Documentation,Low stock,High,Buyer 03,2025-05-30 00:00:00,,In Progress,No
+ACT0073,2025-03-18 00:00:00,SUP002,PO00443,Cost,Late delivery affecting plan,Low,Buyer 01,2025-03-24 00:00:00,,In Progress,Yes
+ACT0074,2025-10-30 00:00:00,SUP016,PO00451,Delivery,Recurring defect,Low,Buyer 01,2025-11-09 00:00:00,2025-11-09 00:00:00,Closed,No
+ACT0075,2025-10-28 00:00:00,SUP001,PO00818,Documentation,Recurring defect,Medium,Buyer 08,2025-11-08 00:00:00,,Open,Yes
+ACT0076,2025-02-23 00:00:00,SUP019,PO00601,Capacity,Price variance review,Low,Buyer 07,2025-03-14 00:00:00,,Open,Yes
+ACT0077,2025-09-03 00:00:00,SUP025,PO00364,Documentation,Late delivery affecting plan,High,Buyer 06,2025-09-06 00:00:00,,Open,Yes
+ACT0078,2025-05-30 00:00:00,SUP021,PO00213,Cost,Late delivery affecting plan,High,Buyer 07,2025-06-13 00:00:00,,Open,No
+ACT0079,2025-10-12 00:00:00,SUP014,PO00765,Inventory,Price variance review,High,Buyer 02,2025-11-06 00:00:00,2025-11-05 00:00:00,Closed,No
+ACT0080,2025-07-12 00:00:00,SUP020,PO00055,Quality,Missing compliance documents,Low,Buyer 03,2025-07-26 00:00:00,,Open,No
+ACT0081,2025-07-15 00:00:00,SUP009,PO00369,Documentation,Capacity constraint,Medium,Buyer 03,2025-07-27 00:00:00,2025-07-22 00:00:00,Closed,No
+ACT0082,2025-05-04 00:00:00,SUP001,PO00058,Documentation,Missing compliance documents,Critical,Buyer 04,2025-05-09 00:00:00,,Open,No
+ACT0083,2025-07-02 00:00:00,SUP024,PO00177,Documentation,Low stock,Low,Buyer 05,2025-07-26 00:00:00,2025-07-21 00:00:00,Closed,No
+ACT0084,2025-06-30 00:00:00,SUP012,PO00831,Capacity,Missing compliance documents,Medium,Buyer 05,2025-07-22 00:00:00,2025-07-16 00:00:00,Closed,No
+ACT0085,2025-10-30 00:00:00,SUP019,PO00180,Quality,Missing compliance documents,Critical,Buyer 03,2025-11-14 00:00:00,2025-11-13 00:00:00,Closed,No
+ACT0086,2025-06-03 00:00:00,SUP017,PO00585,Capacity,Late delivery affecting plan,Low,Buyer 04,2025-06-12 00:00:00,,In Progress,No
+ACT0087,2025-09-04 00:00:00,SUP001,PO00207,Inventory,Late delivery affecting plan,High,Buyer 04,2025-09-29 00:00:00,,In Progress,Yes
+ACT0088,2025-09-07 00:00:00,SUP013,PO00681,Inventory,Recurring defect,Critical,Buyer 07,2025-09-21 00:00:00,,Open,Yes
+ACT0089,2025-11-10 00:00:00,SUP010,PO00957,Cost,Low stock,Critical,Buyer 06,2025-11-29 00:00:00,,In Progress,Yes
+ACT0090,2025-08-20 00:00:00,SUP019,PO00414,Inventory,Price variance review,Critical,Buyer 08,2025-09-04 00:00:00,,Open,Yes
+ACT0091,2025-07-01 00:00:00,SUP017,PO00701,Delivery,Capacity constraint,Low,Buyer 05,2025-07-10 00:00:00,,Open,No
+ACT0092,2025-08-23 00:00:00,SUP018,PO00381,Documentation,Low stock,High,Buyer 03,2025-09-06 00:00:00,,Open,No
+ACT0093,2025-02-10 00:00:00,SUP015,PO00263,Delivery,Capacity constraint,Low,Buyer 06,2025-03-06 00:00:00,,In Progress,Yes
+ACT0094,2025-01-01 00:00:00,SUP012,PO00014,Delivery,Capacity constraint,Low,Buyer 04,2025-01-07 00:00:00,,In Progress,Yes
+ACT0095,2025-04-03 00:00:00,SUP006,PO00590,Documentation,Missing compliance documents,High,Buyer 03,2025-04-15 00:00:00,,Open,Yes
+ACT0096,2025-04-09 00:00:00,SUP001,PO00288,Capacity,Missing compliance documents,Critical,Buyer 06,2025-04-28 00:00:00,,Open,No
+ACT0097,2025-09-19 00:00:00,SUP018,PO00889,Quality,Capacity constraint,Low,Buyer 04,2025-09-26 00:00:00,,In Progress,No
+ACT0098,2025-04-12 00:00:00,SUP025,PO00462,Inventory,Capacity constraint,High,Buyer 03,2025-04-16 00:00:00,,Open,No
+ACT0099,2025-03-18 00:00:00,SUP020,PO00142,Cost,Capacity constraint,Critical,Buyer 06,2025-04-11 00:00:00,,Open,No
+ACT0100,2025-06-23 00:00:00,SUP013,PO00770,Cost,Low stock,Low,Buyer 02,2025-07-17 00:00:00,2025-07-11 00:00:00,Closed,No
